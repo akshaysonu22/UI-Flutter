@@ -29,7 +29,7 @@ class Exp2bPage extends StatelessWidget {
               Container(color: Colors.yellow),
               Align(
                 alignment: Alignment.center,
-                child: Container(color: Colors.red, width: 100, height: 100),
+                child: Container(color: Colors.black width: 100, height: 100),
               ),
               const Align(
                 alignment: Alignment.bottomRight,

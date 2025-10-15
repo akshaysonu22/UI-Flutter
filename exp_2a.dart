@@ -27,7 +27,7 @@ class Exp2aPage extends StatelessWidget {
           Container(
             padding: const EdgeInsets.all(12),
             decoration: BoxDecoration(
-              color: Colors.amber[200],
+              color: Colors.blue[200],
               borderRadius: BorderRadius.circular(8),
             ),
             child: const Text("This is inside a Container widget."),
